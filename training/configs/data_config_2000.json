@@ -1,0 +1,56 @@
+{
+  "max_sample_time_range": 80.0,
+  "min_sample_time_range": 70.0,
+  "min_track_len": 4,
+  "time_step": 80.0,
+  "max_value": {
+    "r": 1.0,
+    "amp": 1.0,
+    "snr": 1.0,
+    "height": 1.0,
+    "elev": {
+      "min": 0.0,
+      "max": 90.0
+    },
+    "speed": 1.0
+  },
+  "split_azim_width": 30.0,
+  "split_pad_width": 0.02,
+  "r1": 0.0,
+  "sample_len": 2000,
+  "n_areas_to_sample_in_each_step": 0,
+  "only_primary_and_fused_points": true,
+  "radial_split_borders": [
+    [
+      -1.0,
+      -1.0
+    ]
+  ],
+  "suppress_false_points": false,
+  "cache_size": 128,
+  "max_sample_count": null,
+  "normalization_factor": {
+    "time": 80.0,
+    "r": 1.0,
+    "amp": 1.0,
+    "snr": 1.0,
+    "height": 1.0,
+    "elev": {
+      "min": 0.0,
+      "range": 90.0
+    },
+    "speed_half": 1.0,
+    "lon": null,
+    "lat": null,
+    "az": {
+      "min": -180,
+      "range": 360
+    }
+  },
+  "dt_between_circles": 9.0,
+  "only_last_second_of_each_step": false,
+  "remove_uncertain_points": true,
+  "r_clutter_region": 1.0,
+  "radar_type": "default",
+  "version": 2
+}

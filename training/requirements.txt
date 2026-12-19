@@ -1,0 +1,23 @@
+# B02 后羿微调 —— 训练机最小依赖
+# 先装 torch（cu128 轮子）：
+#   pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cu128
+# 再装下面这些，最后装本地 wheel：
+#   pip install route_tools-0.3.1-py3-none-any.whl
+#   pip install -e model_association
+torch==2.8.0
+transformers==4.47.0
+peft==0.18.1
+accelerate==1.13.0
+safetensors==0.7.0
+tokenizers==0.21.4
+huggingface-hub==0.36.0
+h5py==3.15.1
+numpy==2.3.5
+scipy==1.17.0
+pandas==3.0.0
+numba==0.63.1
+matplotlib==3.10.8
+pydantic==2.12.5
+typer==0.24.1
+tqdm==4.67.1
+PyYAML==6.0.3

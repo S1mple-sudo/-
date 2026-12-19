@@ -1,0 +1,39 @@
+{
+  "status": "success",
+  "input": "/input",
+  "output": "/output",
+  "task": "all",
+  "test": true,
+  "started_at": "2026-12-05T07:48:07.074401+00:00",
+  "packages": 5,
+  "circles": 3596,
+  "tracks": 908636,
+  "per_package": [
+    {
+      "name": "train_001.dat",
+      "circles": 720,
+      "tracks": 219111
+    },
+    {
+      "name": "train_002.dat",
+      "circles": 719,
+      "tracks": 170826
+    },
+    {
+      "name": "train_003.dat",
+      "circles": 719,
+      "tracks": 177088
+    },
+    {
+      "name": "train_004.dat",
+      "circles": 719,
+      "tracks": 180209
+    },
+    {
+      "name": "train_005.dat",
+      "circles": 719,
+      "tracks": 161402
+    }
+  ],
+  "wall_seconds": 788.802
+}

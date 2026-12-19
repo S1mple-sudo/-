@@ -1,0 +1,8 @@
+B02_Houyi_TrainPack_v2.zip
+size_bytes: 902185249
+size_mb: 860.4
+sha256: 6678d77c69edef7b4567d803c532d31c5cb08988196ca79d52f6468ff7f7093e
+entries: 81
+built: 2026-11-19 (含 stop_epoch/评估集说明修订)
+
+校验命令：certutil -hashfile B02_Houyi_TrainPack_v2.zip SHA256

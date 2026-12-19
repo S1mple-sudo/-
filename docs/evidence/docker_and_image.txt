@@ -1,0 +1,20 @@
+Docker 版本
+  docker --version        : Docker version 29.10.1, build c48360f
+  client / server         : Client 29.10.1 / Server 29.10.1 (linux, amd64)
+  OSType                  : linux
+  Docker Desktop 后端     : WSL2
+  WSL                     : 3.0.1（内核 6.18.40.1-1），默认版本 2
+
+镜像
+  repository:tag          : t001523:v27
+  image id                : 5a2d6bf3c752
+  大小                    : 3.09 GB
+  创建时间                : 2026-12-05T07:46:27Z
+  ENTRYPOINT              : ["/app/program/solution/run.sh"]
+  CMD                     : ["--task","all","--test","--out-dir","/output"]
+  完整 manifest digest    : sha256:5a2d6bf3c752515200dc64fa2c6f5d7bc955c65c831111e66aa5d49e66cd6f5c
+
+运行环境
+  主机                    : Windows 11 家庭版 10.0.26300
+  项目路径                : T001523_v27_code（解压自 T001523_v27_code.zip）
+  输出挂载                : <output-dir> -> /output
