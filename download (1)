@@ -1,0 +1,33 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# 官方数据、二进制与临时产物（见 docs/ 中的说明），不入库
+data/raw/*
+data/inputs/*
+data/official/*
+data/handoff/*
+dist/
+out/
+*.zip
+*.hdf5
+*.h5
+*.dat
+*.exe
+*.log
+.env
+checkpoints/
+
+# 但 Docker 实跑证据日志需要入库
+!docs/evidence/
+!docs/evidence/logs/
+!docs/evidence/**/*.log

@@ -1,0 +1,2 @@
+# numpy only (pure CPU). Pinned to the version verified inside Docker on 2026-12-05.
+numpy==2.5.5
