@@ -1,0 +1,8 @@
+命令: docker info --format '{{.OSType}}'
+工作目录: <local-build-dir>
+
+--- stdout ---
+linux
+
+--- 退出码 ---
+0

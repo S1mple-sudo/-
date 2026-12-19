@@ -1,0 +1,9 @@
+{
+  "host": "127.0.0.1",
+  "port": 9902,
+  "serve": {
+    "truth_dir": "Z:\\input",
+    "out_dir": "Z:\\output",
+    "select": null
+  }
+}
