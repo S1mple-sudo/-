@@ -1,0 +1,4 @@
+﻿numpy>=2.0
+# torch 先按官方 index 装（必须 cu128，50 系显卡才认）：
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+# 这里不写死 torch，避免 pip 装成 CPU 版

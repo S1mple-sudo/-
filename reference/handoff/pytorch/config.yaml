@@ -1,0 +1,27 @@
+﻿# B02 跟踪器参数（与 b02/tracker.py 的 DEFAULTS 一致）
+dt: 5.0                # 秒/圈（赛题固定）
+rmax: 30000.0          # 米，探测范围
+
+gate: 12.0             # 卡方门（3 自由度），实验最优
+cap: 5                 # 每航迹候选数上限
+cap_hi: 25             # 高杂波时的候选数上限
+lam_cap: 1.5e-11       # 触发 cap_hi 的杂波密度门限
+
+s_r: 60.0              # 量测噪声：距离
+s_xy: 70.0             # 量测噪声：水平
+s_z: 90.0              # 量测噪声：高度
+
+confirm_hits: 3
+sustain_n: 5
+sustain_m: 2
+coast: 5
+
+init_gate: 300.0       # 三点起批的第三点门限（米）
+vmin: 30.0
+vmax: 700.0
+max_tracklets: 300
+max_tracks: 20
+
+boundary: true         # 超出 1.02*rmax 停止外推
+pd: 0.8                # 关联用的检测概率（常数近似）
+q_bank: [2.0, 60.0]    # IMM 两个模型的过程噪声
